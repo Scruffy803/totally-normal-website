@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Important Message</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      font-family: 'Comic Sans MS', 'Chalkboard SE', cursive;
+      overflow: hidden;
+      animation: flashBg 2.5s infinite;
+    }
+
+    @keyframes flashBg {
+      0%   { background-color: #ffb3d9; }
+      10%  { background-color: #ffd1a3; }
+      20%  { background-color: #fff5a3; }
+      30%  { background-color: #b3f0c2; }
+      40%  { background-color: #a3dff5; }
+      50%  { background-color: #d4b3f5; }
+      60%  { background-color: #f5b3b3; }
+      70%  { background-color: #ffd9a3; }
+      80%  { background-color: #b3f5e0; }
+      90%  { background-color: #f5b3e0; }
+      100% { background-color: #ffb3d9; }
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.88);
+      border-radius: 24px;
+      padding: 60px 80px;
+      text-align: center;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.25);
+      max-width: 700px;
+      width: 90%;
+    }
+
+    h1 {
+      font-size: 4rem;
+      color: #cc0055;
+      text-shadow: 3px 3px 0 #ffaacc;
+      animation: wiggle 0.3s infinite;
+      line-height: 1.1;
+      margin-bottom: 20px;
+    }
+
+    @keyframes wiggle {
+      0%   { transform: rotate(-3deg) scale(1.02); }
+      50%  { transform: rotate(3deg) scale(0.98); }
+      100% { transform: rotate(-3deg) scale(1.02); }
+    }
+
+    .emoji {
+      font-size: 5rem;
+      display: block;
+      margin-bottom: 24px;
+      animation: bounce 0.5s infinite alternate;
+    }
+
+    @keyframes bounce {
+      from { transform: translateY(0); }
+      to   { transform: translateY(-20px); }
+    }
+
+    p.subtitle {
+      font-size: 1.4rem;
+      color: #555;
+      margin-bottom: 32px;
+    }
+
+    .gif-container {
+      margin: 0 auto;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 5px dashed #ff4da6;
+      max-width: 480px;
+    }
+
+    .gif-container img {
+      width: 100%;
+      display: block;
+    }
+
+    .gif-placeholder {
+      padding: 40px;
+      color: #aaa;
+      font-size: 1rem;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="emoji">🤣</span>
+    <h1>YOU HAVE BEEN TICKLED!</h1>
+    <p class="subtitle">There is no escape. The tickle monster found you.</p>
+
+    <div class="gif-container">
+      <!--
+        PASTE YOUR TICKLING GIF URL BELOW.
+        Replace the src attribute value with your gif link.
+        Example:
+          <img src="https://example.com/tickle.gif" alt="tickle gif" />
+      -->
+      <img src="https://i.pinimg.com/736x/93/69/b4/9369b4ff5b31d80ebb8b4737cb926789.jpg" alt="tickle gif" /> 
+    </div>
+  </div>
+</body>
+</html>
